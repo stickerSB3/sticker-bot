@@ -1,6 +1,6 @@
 import telebot
 
-TOKEN = "PUT_YOUR_TOKEN_HERE"
+TOKEN = "8747110847:AAGi_s-TlUY7yHelWZe7fEKxWtLIuzJSHBg"
 bot = telebot.TeleBot(TOKEN)
 
 @bot.message_handler(commands=['start'])
